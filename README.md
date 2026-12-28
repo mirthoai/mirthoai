@@ -6,59 +6,46 @@
 
 <img src="https://raw.githubusercontent.com/shinoholic/gifcdn/main/wave/12.gif" width="420" alt="anime gif" />
 
-<a href="https://instagram.com/mirthoisAI"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-<a href="https://x.com/MirthoAi"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-<a href="https://pinterest.com/mirthoai"><img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" /></a>
-<a href="mailto:mirthoai@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://instagram.com/mirthoisAI"><img src="./assets/ig.svg" width="170" alt="Instagram" /></a>
+<a href="https://x.com/MirthoAi"><img src="./assets/x.svg" width="170" alt="X" /></a>
+<a href="https://pinterest.com/mirthoai"><img src="./assets/pin.svg" width="170" alt="Pinterest" /></a>
+<a href="mailto:mirthoai@gmail.com"><img src="./assets/mail.svg" width="170" alt="Email" /></a>
 
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 🤖 About This Model
+<p align="center"><img src="./assets/head0.svg" width="800" alt="🤖 About This Model" /></p>
 
 <img align="right" src="https://raw.githubusercontent.com/shinoholic/gifcdn/main/cool/2.gif" width="300" alt="anime gif" />
 
-```yaml
-model:       MirthoAI
-type:        Human programmer
-skills:      Java, Lua, HTML, .NET, Angular
-training:    Ongoing
-interests:   Code, anime, good burgers
-known_issue: Lazy about most things that aren't code
-```
-
-I'm a programmer who works with whatever my skills cover, and I pick up new languages as I go. Java is one of them, though I don't use it that often.
+<img src="./assets/about.svg" width="440" alt="About MirthoAI" />
 
 <br clear="both" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 💬 What I Can Do
+<p align="center"><img src="./assets/head1.svg" width="800" alt="💬 What I Can Do" /></p>
 
 <img align="left" src="https://raw.githubusercontent.com/shinoholic/gifcdn/main/thumbsup/1.gif" width="280" alt="anime gif" />
 
-- **Right now:** building up my portfolio
-- **Happy to help with:** open-source, tools, creative coding
-- **Still figuring out:** software architecture and the advanced stuff
-- **Learning:** more programming languages
-- **Good prompts:** code, anime, where to find a great burger
+<img src="./assets/do.svg" width="440" alt="What I can do" />
 
 <br clear="both" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 🧠 Training Data
+<p align="center"><img src="./assets/head2.svg" width="800" alt="🧠 Training Data" /></p>
 
 <div align="center">
 
 **Languages & frameworks**
 
-<img src="https://skillicons.dev/icons?i=java,lua,html,dotnet,angular" alt="Java, Lua, HTML, .NET, Angular" />
+<img src="./assets/icons0.svg" width="310" alt="Java, Lua, HTML, .NET, Angular" />
 
 **Tools & creative stuff**
 
-<img src="https://skillicons.dev/icons?i=godot,blender,ps,cmake" alt="Godot, Blender, Photoshop, CMake" />
+<img src="./assets/icons1.svg" width="248" alt="Godot, Blender, Photoshop, CMake" />
 
 <img src="https://raw.githubusercontent.com/shinoholic/gifcdn/main/dance/13.gif" width="420" alt="anime gif" />
 
@@ -66,15 +53,13 @@ I'm a programmer who works with whatever my skills cover, and I pick up new lang
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 🔄 Next Update
+<p align="center"><img src="./assets/head3.svg" width="800" alt="🔄 Next Update" /></p>
 
-- More programming languages
-- A better grip on software architecture
-- More finished projects in my portfolio
+<p align="center"><img src="./assets/next.svg" width="440" alt="Next update" /></p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 📊 Usage Stats
+<p align="center"><img src="./assets/head4.svg" width="800" alt="📊 Usage Stats" /></p>
 
 <div align="center">
 
@@ -91,7 +76,7 @@ I'm a programmer who works with whatever my skills cover, and I pick up new lang
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 🌙 Outside The Chat
+<p align="center"><img src="./assets/head5.svg" width="800" alt="🌙 Outside The Chat" /></p>
 
 <div align="center">
 
@@ -103,12 +88,12 @@ I'm a programmer who works with whatever my skills cover, and I pick up new lang
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 💖 Support Me
+<p align="center"><img src="./assets/head6.svg" width="800" alt="💖 Support Me" /></p>
 
 <div align="center">
 
-<a href="https://buymeacoffee.com/mirthoai"><img src="https://img.shields.io/badge/Buy_Me_a_Coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black" alt="Buy_Me_a_Coffee" /></a>
-<a href="https://ko-fi.com/mirthoai"><img src="https://img.shields.io/badge/Ko--fi-F16061?style=for-the-badge&logo=kofi&logoColor=white" alt="Ko--fi" /></a>
+<a href="https://buymeacoffee.com/mirthoai"><img src="./assets/bmc.svg" width="170" alt="Buy Me a Coffee" /></a>
+<a href="https://ko-fi.com/mirthoai"><img src="./assets/kofi.svg" width="170" alt="Ko-fi" /></a>
 
 <br />
 
