@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=230&section=header&text=Hey%2C%20I%27m%20MirthoAI&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=How%20can%20I%20help%20you%20today%3F%20%E2%9C%A8&descAlignY=58" width="100%" alt="MirthoAI" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=F75C7E&center=true&vCenter=true&width=650&lines=Ask+me+anything...;Thinking...+%F0%9F%92%AD;Self-described+lazy+bum+%F0%9F%98%B4;Only+real+ambition%3A+write+code;Leveling+up+in+Java+%E2%98%95;Open+to+collabs+%26+opportunities+%E2%9C%A8" alt="typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=900&color=F75C7E&center=true&vCenter=true&width=650&lines=Ask+me+anything.;Thinking...;I+write+code.;I+also+watch+a+lot+of+anime.;Still+learning%2C+always+updating." alt="typing intro" />
 
 <img src="https://raw.githubusercontent.com/shinoholic/gifcdn/main/wave/12.gif" width="420" alt="anime gif" />
 
@@ -15,40 +15,40 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 🌸 Character Profile
+## 🤖 About This Model
 
 <img align="right" src="https://raw.githubusercontent.com/shinoholic/gifcdn/main/cool/2.gif" width="300" alt="anime gif" />
 
 ```yaml
-name:      MirthoAI
-class:     Java Developer (still grinding XP)
-passive:   Lazy about everything except code
-building:  Java projects + my portfolio
-learning:  Java, software architecture, new languages
-fuel:      Anime and good burgers
+model:       MirthoAI
+type:        Human programmer
+skills:      Java, Lua, HTML, .NET, Angular
+training:    Ongoing
+interests:   Code, anime, good burgers
+known_issue: Lazy about most things that aren't code
 ```
 
-**For recruiters, the short version:** I build with Java, I'm actively growing my portfolio, and I learn by making things. I'm not done learning, and I'm not pretending to be.
+I'm a programmer who works with whatever my skills cover, and I pick up new languages as I go. Java is one of them, though I don't use it that often.
 
 <br clear="both" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## ⚔️ Current Quests
+## 💬 What I Can Do
 
 <img align="left" src="https://raw.githubusercontent.com/shinoholic/gifcdn/main/thumbsup/1.gif" width="280" alt="anime gif" />
 
-- 🔭 **Working on:** expanding my portfolio with Java projects
-- 🤝 **Want to collab on:** open-source, Java tools, creative coding
-- 🆘 **Need help with:** advanced Java and software architecture
-- 🌱 **Learning:** Java, plus new languages for my stack
-- 💬 **Ask me about:** coding, coding, anime, or the best burgers
+- **Right now:** building up my portfolio
+- **Happy to help with:** open-source, tools, creative coding
+- **Still figuring out:** software architecture and the advanced stuff
+- **Learning:** more programming languages
+- **Good prompts:** code, anime, where to find a great burger
 
 <br clear="both" />
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 🎒 Inventory (Tech Stack)
+## 🧠 Training Data
 
 <div align="center">
 
@@ -66,18 +66,15 @@ fuel:      Anime and good burgers
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 🗺️ Skill Tree
+## 🔄 Next Update
 
-- [x] Start coding and refuse to stop
-- [ ] Go deeper into Java (collections, concurrency, testing)
-- [ ] Understand software architecture for real
-- [ ] Ship projects I'm proud to show
-- [ ] Pick up another language
-- [ ] Land a cool dev opportunity
+- More programming languages
+- A better grip on software architecture
+- More finished projects in my portfolio
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 📊 Power Level
+## 📊 Usage Stats
 
 <div align="center">
 
@@ -94,11 +91,11 @@ fuel:      Anime and good burgers
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 🍔 Side Quests
+## 🌙 Outside The Chat
 
 <div align="center">
 
-| 🍜 Snack break | 😴 Lazy mode | 🎉 Code finally runs |
+| 🍜 Refueling | 😴 Low power mode | 🎉 Code ran first try |
 |:---:|:---:|:---:|
 | <img src="https://raw.githubusercontent.com/shinoholic/gifcdn/main/nom/12.gif" width="260" alt="anime gif" /> | <img src="https://raw.githubusercontent.com/shinoholic/gifcdn/main/sleep/14.gif" width="260" alt="anime gif" /> | <img src="https://raw.githubusercontent.com/shinoholic/gifcdn/main/happy/11.gif" width="260" alt="anime gif" /> |
 
@@ -106,7 +103,7 @@ fuel:      Anime and good burgers
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20,24&height=3" width="100%" alt="" />
 
-## 💖 Support the Grind
+## 💖 Support Me
 
 <div align="center">
 
@@ -115,11 +112,11 @@ fuel:      Anime and good burgers
 
 <br />
 
-### Thanks for stopping by, come say hi ✨
+### Is there anything else I can help you with? ✨
 
 <img src="https://raw.githubusercontent.com/shinoholic/gifcdn/main/wave/1.gif" width="380" alt="anime gif" />
 
-<img src="https://komarev.com/ghpvc/?username=mirthoAi&label=cuties+who+visited&color=f75c7e&style=for-the-badge" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=mirthoAi&label=chats+started&color=f75c7e&style=for-the-badge" alt="Profile views" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=130&section=footer" width="100%" alt="" />
 
